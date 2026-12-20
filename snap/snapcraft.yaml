@@ -1,6 +1,6 @@
 name: betterleaks
 base: core26
-version: '1.10.1'
+version: '2.0.3'
 title: Betterleaks
 icon: snap/gui/betterleaks.png
 summary: Find leaked secrets in Git, files, code hosts and S3 buckets
